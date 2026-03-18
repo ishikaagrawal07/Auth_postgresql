@@ -1,0 +1,10 @@
+fastapi
+uvicorn[standard]
+sqlalchemy[asyncio]
+bcrypt==4.0.1
+asyncpg
+python-jose[cryptography]
+python-dotenv
+fastapi-mail
+jinja2
+pydantic[email]
